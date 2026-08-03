@@ -244,7 +244,7 @@ namespace plugin
 
         for (auto const& pl : pluginLibs) {
 
-            for (auto const dep : pl->m_libPtr->GetDependencies()) {
+            for (auto const& dep : pl->m_libPtr->GetDependencies()) {
 
                 auto const id = dep->GetInterfaceId();
                 auto const& extensionVect = m_extensionMap[id];
