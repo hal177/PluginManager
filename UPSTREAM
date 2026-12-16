@@ -1,0 +1,8 @@
+# Where src/ comes from: PluginManager has no releases; src/ is the tree of a commit of
+# our repository, the one the applications build. git rev-parse 2.0:src equals its tree.
+project    https://github.com/hal177/PluginManager
+version    2.0
+commit     99213c8d15e202f34d982fc3b35111ff44944f0d
+tree       d017a929621e4b64c6d689d3147a3e9e07d1a5c2
+archive    git archive 99213c8d15e202f34d982fc3b35111ff44944f0d
+license    0BSD (Free Public License 1.0.0, in src/README.md)
